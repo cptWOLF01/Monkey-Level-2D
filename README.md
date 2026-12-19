@@ -16,8 +16,8 @@
 
 <table>
   <tr>
-    <td><img src="assets/screenshots/Monkey%20Level%20main%20menu.png" alt="Monkey Level main menu" width="450" /></td>
-    <td><img src="assets/screenshots/Monkey%20Level%20platform%20gameplay%20with%20lava%20and%20traps.png" alt="Monkey Level platform gameplay" width="450" /></td>
+    <td><img src="assets/screenshots/mainmenu.png" alt="Monkey Level main menu" width="450" /></td>
+    <td><img src="assets/screenshots/gameplay.png" alt="Monkey Level platform gameplay" width="450" /></td>
   </tr>
 </table>
 
@@ -48,19 +48,19 @@ The project includes a **50-level fruit-puzzle campaign**, character customizati
 ### 🗺️ Explore the Cursed Temple
 
 <div align="center">
-  <img src="assets/screenshots/cursed-temple-map.webp" alt="Cursed Temple level-selection map" width="950" />
+  <img src="assets/screenshots/templemap.png" alt="Cursed Temple level-selection map" width="950" />
 </div>
 
 ### 🔥 Dodge Traps. Collect Fruit. Reach the Exit.
 
 <div align="center">
-  <img src="assets\screenshots\Monkey-Level-main-menu.png" alt="Monkey Level platform gameplay with lava and traps" width="950" />
+  <img src="assets\screenshots\gameplay.png" alt="Monkey Level platform gameplay with lava and traps" width="950" />
 </div>
 
 ### 🎨 Customize Your Monkey
 
 <div align="center">
-  <img src="assets\screenshots\Character-customization-showing-fur,-scarf-and-accessories.png" alt="Character customization showing fur, scarf and accessories" width="950" />
+  <img src="assets\screenshots\character" alt="Character customization showing fur, scarf and accessories" width="950" />
 </div>
 
 <details>
