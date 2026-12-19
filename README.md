@@ -14,7 +14,12 @@
 
 [**🎮 Source Code**](https://github.com/cptWOLF01/Monkey-Level-2D) · [**📦 Releases**](https://github.com/cptWOLF01/Monkey-Level-2D/releases) · [**👨‍💻 Developer**](https://github.com/cptWOLF01)
 
-<img src="assets/screenshots/main-menu.webp" alt="Monkey Level main menu" width="900" />
+<table>
+  <tr>
+    <td><img src="assets/screenshots/Monkey%20Level%20main%20menu.png" alt="Monkey Level main menu" width="450" /></td>
+    <td><img src="assets/screenshots/Monkey%20Level%20platform%20gameplay%20with%20lava%20and%20traps.png" alt="Monkey Level platform gameplay" width="450" /></td>
+  </tr>
+</table>
 
 </div>
 
