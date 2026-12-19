@@ -60,7 +60,7 @@ The project includes a **50-level fruit-puzzle campaign**, character customizati
 ### 🎨 Customize Your Monkey
 
 <div align="center">
-  <img src="assets\screenshots\character" alt="Character customization showing fur, scarf and accessories" width="950" />
+  <img src="assets\screenshots\character.png" alt="Character customization showing fur, scarf and accessories" width="950" />
 </div>
 
 <details>
