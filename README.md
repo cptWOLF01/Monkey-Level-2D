@@ -54,13 +54,13 @@ The project includes a **50-level fruit-puzzle campaign**, character customizati
 ### 🔥 Dodge Traps. Collect Fruit. Reach the Exit.
 
 <div align="center">
-  <img src="assets/screenshots/lava-gameplay.webp" alt="Monkey Level platform gameplay with lava and traps" width="950" />
+  <img src="assets\screenshots\Monkey-Level-main-menu.png" alt="Monkey Level platform gameplay with lava and traps" width="950" />
 </div>
 
 ### 🎨 Customize Your Monkey
 
 <div align="center">
-  <img src="assets/screenshots/character-customization.webp" alt="Character customization showing fur, scarf and accessories" width="950" />
+  <img src="assets\screenshots\Character-customization-showing-fur,-scarf-and-accessories.png" alt="Character customization showing fur, scarf and accessories" width="950" />
 </div>
 
 <details>
@@ -71,7 +71,7 @@ The project includes a **50-level fruit-puzzle campaign**, character customizati
 The following image is included as a **world-map visual reference**, not as a screenshot of the playable Monkey Level build.
 
 <div align="center">
-  <img src="assets/screenshots/world-map-reference.webp" alt="World map design reference with numbered levels" width="750" />
+  <img src="assets/screenshots/Cursed-Temple-level-selection-map.png" alt="World map design reference with numbered levels" width="750" />
 </div>
 
 </details>
