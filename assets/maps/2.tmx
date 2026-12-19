@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="orthogonal" renderorder="right-down" width="30" height="17" tilewidth="16" tileheight="16" nextlayerid="3" nextobjectid="134">
+<tileset firstgid="1" name="Pixel Frog Terrain" tilewidth="16" tileheight="16" tilecount="242" columns="22"><image source="../images/terrain.png" width="352" height="176"/></tileset>
+<objectgroup id="2" name="Terrain" draworder="index">
+<object id="100" name="ledge-1" gid="7" x="14.5" y="199" width="15" height="16"/>
+<object id="101" name="ledge-1" gid="8" x="29.5" y="199" width="14" height="16"/>
+<object id="102" name="ledge-1" gid="8" x="43.5" y="199" width="15" height="16"/>
+<object id="103" name="ledge-1" gid="8" x="58.5" y="199" width="14" height="16"/>
+<object id="104" name="ledge-1" gid="9" x="72.5" y="199" width="15" height="16"/>
+<object id="105" name="ledge-1" gid="51" x="14.5" y="215" width="15" height="16"/>
+<object id="106" name="ledge-1" gid="52" x="29.5" y="215" width="14" height="16"/>
+<object id="107" name="ledge-1" gid="52" x="43.5" y="215" width="15" height="16"/>
+<object id="108" name="ledge-1" gid="52" x="58.5" y="215" width="14" height="16"/>
+<object id="109" name="ledge-1" gid="53" x="72.5" y="215" width="15" height="16"/>
+<object id="110" name="ledge-3" gid="7" x="133" y="164" width="20" height="13"/>
+<object id="111" name="ledge-3" gid="8" x="153" y="164" width="20" height="13"/>
+<object id="112" name="ledge-3" gid="9" x="173" y="164" width="20" height="13"/>
+<object id="113" name="ledge-3" gid="51" x="133" y="177" width="20" height="13"/>
+<object id="114" name="ledge-3" gid="52" x="153" y="177" width="20" height="13"/>
+<object id="115" name="ledge-3" gid="53" x="173" y="177" width="20" height="13"/>
+<object id="116" name="ledge-5" gid="7" x="232.5" y="124" width="20" height="16"/>
+<object id="117" name="ledge-5" gid="8" x="252.5" y="124" width="21" height="16"/>
+<object id="118" name="ledge-5" gid="9" x="273.5" y="124" width="20" height="16"/>
+<object id="119" name="ledge-5" gid="51" x="232.5" y="140" width="20" height="16"/>
+<object id="120" name="ledge-5" gid="52" x="252.5" y="140" width="21" height="16"/>
+<object id="121" name="ledge-5" gid="53" x="273.5" y="140" width="20" height="16"/>
+<object id="122" name="ledge-7" gid="7" x="333.5" y="176" width="22" height="16"/>
+<object id="123" name="ledge-7" gid="8" x="355.5" y="176" width="21" height="16"/>
+<object id="124" name="ledge-7" gid="9" x="376.5" y="176" width="22" height="16"/>
+<object id="125" name="ledge-7" gid="51" x="333.5" y="192" width="22" height="16"/>
+<object id="126" name="ledge-7" gid="52" x="355.5" y="192" width="21" height="16"/>
+<object id="127" name="ledge-7" gid="53" x="376.5" y="192" width="22" height="16"/>
+<object id="128" name="ledge-9" gid="7" x="408" y="134" width="21" height="16"/>
+<object id="129" name="ledge-9" gid="8" x="429" y="134" width="20" height="16"/>
+<object id="130" name="ledge-9" gid="9" x="449" y="134" width="21" height="16"/>
+<object id="131" name="ledge-9" gid="51" x="408" y="150" width="21" height="16"/>
+<object id="132" name="ledge-9" gid="52" x="429" y="150" width="20" height="16"/>
+<object id="133" name="ledge-9" gid="53" x="449" y="150" width="21" height="16"/>
+</objectgroup>
+<objectgroup id="1" name="Room" opacity="0.4">
+<object id="1" name="safe" x="14.5" y="183" width="73" height="14"/>
+<object id="2" name="start" x="51" y="183" width="1" height="1"/>
+<object id="3" name="pop" x="133" y="151" width="60" height="14"/>
+<object id="4" name="fruit0" x="163" y="151" width="1" height="1"/>
+<object id="5" name="safe" x="232.5" y="108" width="61" height="14"/>
+<object id="6" name="fruit1" x="263" y="108" width="1" height="1"/>
+<object id="7" name="crumble" x="333.5" y="160" width="65" height="14"/>
+<object id="8" name="fruit2" x="366" y="160" width="1" height="1"/>
+<object id="9" name="safe" x="408" y="118" width="62" height="14"/>
+<object id="10" name="exit" x="439" y="118" width="1" height="1"/>
+<object id="11" name="ball" x="227" y="191" width="34" height="1"/>
+<object id="12" name="saw" x="321" y="218" width="48" height="1"/>
+</objectgroup></map>
